@@ -5,15 +5,15 @@
         "name": "Lietuvos energetikos agentūra (LEA)",
         "page_url": "https://degalukainos.ena.lt/",
         "source_date": "2026-11-30",
-        "generated_at": "2026-11-30T10:36:36+00:00",
-        "checksum_sha256": "a0b88e1c56dc6f49eb782bab9e9ac83ff7619d0cd7e09896a5963ec8f9965c5e",
+        "generated_at": "2026-11-30T23:42:14+00:00",
+        "checksum_sha256": "ec8d70ea011f8aab22611ba15e9d4a6de2d26bed7cb4a1d05830920d5e853f10",
         "parser_version": "lea-live-api-v1",
-        "source_updated_at": "2026-11-30T12:03:37+02:00"
+        "source_updated_at": "2026-11-30T13:35:58+02:00"
     },
     "summary": {
         "station_count": 761,
         "coordinate_count": 761,
-        "price_count": 2044,
+        "price_count": 2046,
         "fuels": [
             "pb95",
             "diesel",
@@ -900,11 +900,11 @@
             "longitude": 26.4632926,
             "prices": {
                 "pb95": 1.632,
-                "diesel": 2.132
+                "diesel": 2.098
             },
             "price_updated_at": {
                 "pb95": "2026-11-30T10:00:00+02:00",
-                "diesel": "2026-11-30T10:00:00+02:00"
+                "diesel": "2026-11-30T13:35:58+02:00"
             },
             "unavailable_fuels": []
         },
@@ -15493,12 +15493,15 @@
             "municipality": "Klaipėdos r. sav.",
             "latitude": 55.71917037,
             "longitude": 21.29335463,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.63,
+                "diesel": 2.13
+            },
+            "price_updated_at": {
+                "pb95": "2026-11-30T12:38:34+02:00",
+                "diesel": "2026-11-30T12:38:34+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "45aa3a26f22b4e70",

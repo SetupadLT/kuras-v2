@@ -202252,9 +202252,9 @@
             "fuels": {
                 "pb95": {
                     "minimum": 1.559,
-                    "average": 1.6713425414364602,
+                    "average": 1.6712855172413756,
                     "maximum": 1.89,
-                    "station_count": 724,
+                    "station_count": 725,
                     "winner": {
                         "id": "3ad4281da360b6d2",
                         "brand": "Baltic Petroleum",
@@ -202265,9 +202265,9 @@
                 },
                 "diesel": {
                     "minimum": 2.019,
-                    "average": 2.127702479338865,
+                    "average": 2.127658872077051,
                     "maximum": 2.3,
-                    "station_count": 726,
+                    "station_count": 727,
                     "winner": {
                         "id": "d876b18296771d18",
                         "brand": "Bonsa",
@@ -202496,7 +202496,7 @@
                 },
                 "3ce20acb70578cf9": {
                     "pb95": 1.632,
-                    "diesel": 2.132
+                    "diesel": 2.098
                 },
                 "6e4c6d9bbfaa9412": {
                     "pb95": 1.589,
@@ -205820,6 +205820,10 @@
                     "pb95": 1.63,
                     "diesel": 2.09,
                     "lpg": 1.03
+                },
+                "46184804e26a0df2": {
+                    "pb95": 1.63,
+                    "diesel": 2.13
                 },
                 "45aa3a26f22b4e70": {
                     "pb95": 1.739,
