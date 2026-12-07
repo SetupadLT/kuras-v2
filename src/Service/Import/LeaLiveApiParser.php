@@ -6,7 +6,7 @@ namespace App\Service\Import;
 
 final class LeaLiveApiParser
 {
-    public const VERSION = 'lea-live-api-v1';
+    public const VERSION = 'lea-live-api-v2';
 
     /** @var array<string,string> */
     private const FUEL_MAP = [
@@ -28,7 +28,13 @@ final class LeaLiveApiParser
             throw new \RuntimeException('LEA API atsakyme nerastas kainų masyvas.');
         }
 
+        $records = $payload['data'];
+        $issues = [];
         $lastUpdated = trim((string) ($payload['last_updated'] ?? ''));
+        if ($lastUpdated === '') {
+            [$records, $lastUpdated, $issues] = $this->expandGroupedRecords($records);
+        }
+
         $updatedAt = \DateTimeImmutable::createFromFormat(
             '!Y-m-d H:i:s',
             $lastUpdated,
@@ -44,10 +50,9 @@ final class LeaLiveApiParser
         }
 
         $stations = [];
-        $issues = [];
         $detectedFuels = [];
 
-        foreach ($payload['data'] as $index => $record) {
+        foreach ($records as $index => $record) {
             $rowNumber = $index + 1;
             if (!is_array($record)) {
                 $issues[] = "API įrašas {$rowNumber}: tikėtasi objekto.";
@@ -147,13 +152,101 @@ final class LeaLiveApiParser
             parsed: new ParsedImport(
                 stations: array_values($stations),
                 detectedFuelSlugs: $fuels,
-                rawRowCount: count($payload['data']),
+                rawRowCount: count($records),
                 issues: $issues,
                 sourceDates: [$updatedAt->format('Y-m-d')],
             ),
             sourceDate: $updatedAt->format('Y-m-d'),
             lastUpdated: $updatedAt->format(\DateTimeInterface::ATOM),
         );
+    }
+
+    /**
+     * The current public endpoint groups all fuel prices under one station.
+     * Convert it to the original one-price-per-record shape so station identity,
+     * duplicate handling and validation stay shared between both LEA formats.
+     *
+     * @param list<mixed> $groupedRecords
+     * @return array{0:list<mixed>,1:string,2:list<string>}
+     */
+    private function expandGroupedRecords(array $groupedRecords): array
+    {
+        $records = [];
+        $issues = [];
+        $latestUpdate = null;
+
+        foreach ($groupedRecords as $index => $station) {
+            $rowNumber = $index + 1;
+            if (!is_array($station)) {
+                $issues[] = "API degalinė {$rowNumber}: tikėtasi objekto.";
+                continue;
+            }
+
+            $prices = is_array($station['prices'] ?? null) ? $station['prices'] : [];
+            $fuelTypes = is_array($station['fuel_types'] ?? null) ? $station['fuel_types'] : [];
+            $fuelTypes = array_values(array_unique(array_merge($fuelTypes, array_keys($prices))));
+            if ($fuelTypes === []) {
+                $issues[] = "API degalinė {$rowNumber}: nerasta degalų rūšių.";
+                continue;
+            }
+
+            foreach ($fuelTypes as $fuelType) {
+                if (!is_string($fuelType)) {
+                    $issues[] = "API degalinė {$rowNumber}: netinkama degalų rūšis.";
+                    continue;
+                }
+
+                $price = is_array($prices[$fuelType] ?? null) ? $prices[$fuelType] : [];
+                $submittedAt = trim((string) ($price['submitted_at'] ?? ''));
+                $submittedDate = $this->officialTime($submittedAt);
+                if ($submittedDate !== null && ($latestUpdate === null || $submittedDate > $latestUpdate)) {
+                    $latestUpdate = $submittedDate;
+                }
+
+                $records[] = [
+                    'company_name' => is_array($station['company'] ?? null)
+                        ? (string) ($station['company']['name'] ?? '')
+                        : '',
+                    'gas_station_name' => $station['gas_station_name'] ?? '',
+                    'municipality' => $station['municipality'] ?? '',
+                    'address' => $station['address'] ?? '',
+                    'latitude' => $station['latitude'] ?? null,
+                    'longitude' => $station['longitude'] ?? null,
+                    'fuel_type' => $fuelType,
+                    'price' => $price['price'] ?? null,
+                    'submitted_at' => $submittedAt,
+                ];
+            }
+        }
+
+        return [
+            $records,
+            $latestUpdate?->format('Y-m-d H:i:s') ?? '',
+            $issues,
+        ];
+    }
+
+    private function officialTime(string $value): ?\DateTimeImmutable
+    {
+        if ($value === '') {
+            return null;
+        }
+
+        $date = \DateTimeImmutable::createFromFormat(
+            '!Y-m-d H:i:s',
+            $value,
+            new \DateTimeZone('Europe/Vilnius'),
+        );
+        $errors = \DateTimeImmutable::getLastErrors();
+        if (
+            $date === false
+            || ($errors !== false && ($errors['warning_count'] > 0 || $errors['error_count'] > 0))
+            || $date->format('Y-m-d H:i:s') !== $value
+        ) {
+            return null;
+        }
+
+        return $date;
     }
 
     private function deriveCity(string $address, string $municipality): string

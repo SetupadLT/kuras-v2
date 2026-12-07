@@ -73,7 +73,8 @@ if (isset($options['file'])) {
             $portalHtml,
             static fn (string $url, ?string $referer): string => http_get($url, $referer),
         );
-        $apiUrl = rtrim($config->apiBase, '/') . '/read/prices/latest';
+        $apiUrl = rtrim($config->apiBase, '/')
+            . ($config->token === null ? '/public/prices/latest' : '/read/prices/latest');
         $sourceBody = http_get_lea_api($apiUrl, $config->token);
         $snapshot = (new LeaLiveApiParser())->parse($sourceBody);
         $source = new LeaSource(
@@ -231,7 +232,7 @@ function http_get(string $url, ?string $referer = null): string
     throw new RuntimeException("Nepavyko atsisiųsti {$url} ({$lastError}).");
 }
 
-function http_get_lea_api(string $url, string $token): string
+function http_get_lea_api(string $url, ?string $token): string
 {
     if (!extension_loaded('curl')) {
         throw new RuntimeException('LEA API atsisiuntimui būtinas PHP cURL plėtinys.');
@@ -242,18 +243,22 @@ function http_get_lea_api(string $url, string $token): string
         throw new RuntimeException('Nepavyko inicijuoti LEA API užklausos.');
     }
 
+    $headers = [
+        'Accept: application/json',
+        'Origin: ' . rtrim(LeaPortalConfigLocator::PORTAL_URL, '/'),
+        'Referer: ' . LeaPortalConfigLocator::PORTAL_URL,
+    ];
+    if ($token !== null && $token !== '') {
+        $headers[] = 'Authorization: Bearer ' . $token;
+    }
+
     curl_setopt_array($handle, [
         CURLOPT_RETURNTRANSFER => true,
         CURLOPT_FOLLOWLOCATION => false,
         CURLOPT_CONNECTTIMEOUT => 20,
         CURLOPT_TIMEOUT => 90,
         CURLOPT_USERAGENT => 'Mozilla/5.0 (compatible; KurasPricerBot/1.0; +https://kuras.pricer.lt)',
-        CURLOPT_HTTPHEADER => [
-            'Accept: application/json',
-            'Authorization: Bearer ' . $token,
-            'Origin: ' . rtrim(LeaPortalConfigLocator::PORTAL_URL, '/'),
-            'Referer: ' . LeaPortalConfigLocator::PORTAL_URL,
-        ],
+        CURLOPT_HTTPHEADER => $headers,
         CURLOPT_ENCODING => '',
         CURLOPT_SSL_VERIFYPEER => true,
         CURLOPT_SSL_VERIFYHOST => 2,
