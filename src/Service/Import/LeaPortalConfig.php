@@ -8,7 +8,7 @@ final readonly class LeaPortalConfig
 {
     public function __construct(
         public string $apiBase,
-        public string $token,
+        public ?string $token = null,
     ) {
     }
 }

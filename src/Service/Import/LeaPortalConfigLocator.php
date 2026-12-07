@@ -29,10 +29,11 @@ final class LeaPortalConfigLocator
             $seen[$assetUrl] = true;
             $javascript = $fetch($assetUrl, self::PORTAL_URL);
 
-            if (preg_match('/apiBase:"([^"]+)",token:"([^"]+)"/', $javascript, $match)) {
+            if (preg_match('/apiBase\s*:\s*["\']([^"\']+)["\']/', $javascript, $match)) {
                 $this->assertAllowedApiBase($match[1]);
+                preg_match('/token\s*:\s*["\']([^"\']+)["\']/', $javascript, $tokenMatch);
 
-                return new LeaPortalConfig($match[1], $match[2]);
+                return new LeaPortalConfig($match[1], $tokenMatch[1] ?? null);
             }
 
             foreach ($this->discoverAssets($javascript) as $discoveredUrl) {

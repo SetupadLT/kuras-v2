@@ -47,4 +47,24 @@ final class LeaLiveApiParserTest extends TestCase
 
         (new LeaLiveApiParser())->parse('{"data":[]}');
     }
+
+    public function testItParsesTheCurrentGroupedPublicApiPayload(): void
+    {
+        $json = file_get_contents(dirname(__DIR__) . '/Fixtures/lea_public_api.json');
+        self::assertIsString($json);
+
+        $snapshot = (new LeaLiveApiParser())->parse($json);
+
+        self::assertSame('2026-12-07', $snapshot->sourceDate);
+        self::assertSame('2026-12-07T10:15:00+02:00', $snapshot->lastUpdated);
+        self::assertSame(4, $snapshot->parsed->rawRowCount);
+        self::assertCount(2, $snapshot->parsed->stations);
+        self::assertSame(3, $snapshot->parsed->priceCount());
+        self::assertSame(['pb95', 'diesel', 'lpg'], $snapshot->parsed->detectedFuelSlugs);
+
+        $station = $snapshot->parsed->stations[0];
+        self::assertSame('Testas', $station['brand']);
+        self::assertSame(1.649, $station['prices']['diesel']);
+        self::assertSame(['lpg'], $station['unavailable_fuels']);
+    }
 }

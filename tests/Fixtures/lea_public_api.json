@@ -1,0 +1,38 @@
+{
+  "data": [
+    {
+      "company": {
+        "name": "AB Testas",
+        "logo_url": "https://api-degalukainos.ena.lt/storage/companies/example.png"
+      },
+      "logo_url": "https://api-degalukainos.ena.lt/storage/gas_stations/example.png",
+      "gas_station_name": "Testas",
+      "municipality": "Alytaus m. sav.",
+      "address": "Alytus, Kauno g. 73, 62107",
+      "latitude": 54.40333915,
+      "longitude": 24.03722399,
+      "fuel_types": ["benzinas_95", "dyzelinas", "snd"],
+      "prices": {
+        "benzinas_95": {"price": 1.759, "submitted_at": "2026-12-07 10:00:00"},
+        "dyzelinas": {"price": 1.649, "submitted_at": "2026-12-07 10:00:00"},
+        "snd": {"price": null, "submitted_at": null}
+      }
+    },
+    {
+      "company": {
+        "name": "UAB Antras",
+        "logo_url": null
+      },
+      "logo_url": null,
+      "gas_station_name": "",
+      "municipality": "Vilniaus m. sav.",
+      "address": "Vilnius, Testų g. 1",
+      "latitude": 54.687157,
+      "longitude": 25.279652,
+      "fuel_types": ["benzinas_95"],
+      "prices": {
+        "benzinas_95": {"price": 1.689, "submitted_at": "2026-12-07 10:15:00"}
+      }
+    }
+  ]
+}
