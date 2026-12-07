@@ -212856,7 +212856,7 @@
             "fuels": {
                 "pb95": {
                     "minimum": 1.549,
-                    "average": 1.6480699588477372,
+                    "average": 1.6480082304526753,
                     "maximum": 1.879,
                     "station_count": 729,
                     "winner": {
@@ -212869,7 +212869,7 @@
                 },
                 "diesel": {
                     "minimum": 1.989,
-                    "average": 2.09964295485637,
+                    "average": 2.099601915184688,
                     "maximum": 2.25,
                     "station_count": 731,
                     "winner": {
@@ -213099,8 +213099,8 @@
                     "lpg": 1.039
                 },
                 "3ce20acb70578cf9": {
-                    "pb95": 1.643,
-                    "diesel": 2.098
+                    "pb95": 1.598,
+                    "diesel": 2.068
                 },
                 "6e4c6d9bbfaa9412": {
                     "pb95": 1.589,

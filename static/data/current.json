@@ -5,10 +5,10 @@
         "name": "Lietuvos energetikos agentūra (LEA)",
         "page_url": "https://degalukainos.ena.lt/",
         "source_date": "2026-12-07",
-        "generated_at": "2026-12-07T09:52:41+00:00",
-        "checksum_sha256": "5cf077e63ce409cf7f5b257cac7e4b66566850995e4656fc41ac2043ce5dc5e5",
+        "generated_at": "2026-12-07T13:18:47+00:00",
+        "checksum_sha256": "65f62a6d36ff6ede6c6ca524479d2fddcd7271dcc13c69696538afbdb2bb24af",
         "parser_version": "lea-live-api-v2",
-        "source_updated_at": "2026-12-07T11:28:34+02:00"
+        "source_updated_at": "2026-12-07T14:01:18+02:00"
     },
     "summary": {
         "station_count": 763,
@@ -899,12 +899,12 @@
             "latitude": 55.59049932,
             "longitude": 26.4632926,
             "prices": {
-                "pb95": 1.643,
-                "diesel": 2.098
+                "pb95": 1.598,
+                "diesel": 2.068
             },
             "price_updated_at": {
-                "pb95": "2026-12-07T10:00:00+02:00",
-                "diesel": "2026-12-07T10:00:00+02:00"
+                "pb95": "2026-12-07T14:01:07+02:00",
+                "diesel": "2026-12-07T14:01:18+02:00"
             },
             "unavailable_fuels": []
         },
