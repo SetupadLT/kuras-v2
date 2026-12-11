@@ -1,6 +1,6 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-12-10T18:56:58+00:00",
+    "generated_at": "2026-12-11T09:42:45+00:00",
     "orlen": {
         "source_name": "ORLEN Lietuva",
         "source_url": "https://www.orlenlietuva.lt/en/wholesale/_layouts/f2hCharts/default_lt_M.aspx",
@@ -8,10 +8,6 @@
         "unit": "EUR/l",
         "series": {
             "pb95": [
-                {
-                    "date": "2026-11-10",
-                    "value": 1.563
-                },
                 {
                     "date": "2026-11-11",
                     "value": 1.555
@@ -95,13 +91,13 @@
                 {
                     "date": "2026-12-09",
                     "value": 1.487
+                },
+                {
+                    "date": "2026-12-10",
+                    "value": 1.491
                 }
             ],
             "diesel": [
-                {
-                    "date": "2026-11-10",
-                    "value": 1.989
-                },
                 {
                     "date": "2026-11-11",
                     "value": 1.967
@@ -185,6 +181,10 @@
                 {
                     "date": "2026-12-09",
                     "value": 1.906
+                },
+                {
+                    "date": "2026-12-10",
+                    "value": 1.898
                 }
             ]
         }
