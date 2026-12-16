@@ -1,6 +1,6 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-12-16T14:53:21+00:00",
+    "generated_at": "2026-12-16T22:37:53+00:00",
     "orlen": {
         "source_name": "ORLEN Lietuva",
         "source_url": "https://www.orlenlietuva.lt/en/wholesale/_layouts/f2hCharts/default_lt_M.aspx",
@@ -195,26 +195,6 @@
         "description": "Europe Brent Spot Price FOB.",
         "unit": "USD/bbl",
         "series": [
-            {
-                "date": "2026-08-04",
-                "value": 86.47
-            },
-            {
-                "date": "2026-08-05",
-                "value": 86.65
-            },
-            {
-                "date": "2026-08-06",
-                "value": 89.65
-            },
-            {
-                "date": "2026-08-07",
-                "value": 87.62
-            },
-            {
-                "date": "2026-08-10",
-                "value": 92.74
-            },
             {
                 "date": "2026-08-11",
                 "value": 93.26
@@ -554,6 +534,26 @@
             {
                 "date": "2026-12-08",
                 "value": 101.36
+            },
+            {
+                "date": "2026-12-09",
+                "value": 95.7
+            },
+            {
+                "date": "2026-12-10",
+                "value": 90.83
+            },
+            {
+                "date": "2026-12-11",
+                "value": 84.37
+            },
+            {
+                "date": "2026-12-14",
+                "value": 84.28
+            },
+            {
+                "date": "2026-12-15",
+                "value": 83.33
             }
         ]
     }
