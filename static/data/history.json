@@ -241656,9 +241656,9 @@
             "fuels": {
                 "pb95": {
                     "minimum": 1.529,
-                    "average": 1.6918655221745407,
+                    "average": 1.6893443526170848,
                     "maximum": 1.8,
-                    "station_count": 699,
+                    "station_count": 726,
                     "winner": {
                         "id": "f8358f2ae19aa7c3",
                         "brand": "Stateta",
@@ -241668,29 +241668,29 @@
                     }
                 },
                 "diesel": {
-                    "minimum": 1.929,
-                    "average": 2.078450784593437,
+                    "minimum": 1.89,
+                    "average": 2.0751153846153785,
                     "maximum": 2.21,
-                    "station_count": 701,
+                    "station_count": 728,
                     "winner": {
-                        "id": "0032145f44694bd0",
-                        "brand": "Baltic Petroleum",
-                        "address": "Pakruojis, Statybininkų g. 28, 83163",
-                        "city": "Pakruojis",
-                        "price": 1.929
+                        "id": "37f68547c96901f0",
+                        "brand": "Jozita",
+                        "address": "Telšiai, Masčio g. 21, 87139",
+                        "city": "Telšiai",
+                        "price": 1.89
                     }
                 },
                 "lpg": {
-                    "minimum": 0.909,
-                    "average": 1.0409910714285744,
+                    "minimum": 0.9,
+                    "average": 1.0335956006768237,
                     "maximum": 1.14,
-                    "station_count": 560,
+                    "station_count": 591,
                     "winner": {
-                        "id": "2074a2ba44e3dc05",
-                        "brand": "Skulas",
-                        "address": "Kaunas, Ašigalio g. 1A, 49161",
-                        "city": "Kaunas",
-                        "price": 0.909
+                        "id": "82c20a43023faf6e",
+                        "brand": "Jozita",
+                        "address": "Gargždai, Gamyklos g. 1, 96155",
+                        "city": "Gargždai",
+                        "price": 0.9
                     }
                 }
             },
@@ -242892,12 +242892,12 @@
                 },
                 "96512dc3ef9bb225": {
                     "pb95": 1.649,
-                    "diesel": 2.049,
+                    "diesel": 2.039,
                     "lpg": 0.99
                 },
                 "c9dd8ca36b670685": {
-                    "pb95": 1.559,
-                    "diesel": 1.959,
+                    "pb95": 1.669,
+                    "diesel": 2.039,
                     "lpg": 0.999
                 },
                 "1936a3ec21cd36b2": {
@@ -242906,7 +242906,7 @@
                 },
                 "dfa88a243b9a26bb": {
                     "pb95": 1.64,
-                    "diesel": 2.04,
+                    "diesel": 2.03,
                     "lpg": 0.99
                 },
                 "5d412bc20c1dc373": {
@@ -243216,6 +243216,153 @@
                     "pb95": 1.62,
                     "diesel": 2.04,
                     "lpg": 1.02
+                },
+                "82c20a43023faf6e": {
+                    "pb95": 1.62,
+                    "diesel": 1.99,
+                    "lpg": 0.9
+                },
+                "ae748c39e3b7b988": {
+                    "pb95": 1.62,
+                    "diesel": 1.99,
+                    "lpg": 0.9
+                },
+                "03496e7a3f0b8805": {
+                    "pb95": 1.62,
+                    "diesel": 1.99,
+                    "lpg": 0.9
+                },
+                "758036c6d1a2f887": {
+                    "pb95": 1.62,
+                    "diesel": 1.99,
+                    "lpg": 0.9
+                },
+                "191b12e4a61c3097": {
+                    "pb95": 1.62,
+                    "diesel": 1.99,
+                    "lpg": 0.9
+                },
+                "37dbb39d4ef996c5": {
+                    "pb95": 1.62,
+                    "diesel": 1.99,
+                    "lpg": 0.9
+                },
+                "bc43d3e4991d673c": {
+                    "pb95": 1.62,
+                    "diesel": 1.99,
+                    "lpg": 0.9
+                },
+                "5b6f12bad63ff192": {
+                    "pb95": 1.62,
+                    "diesel": 1.99,
+                    "lpg": 0.9
+                },
+                "4a7d5ad2074d905e": {
+                    "lpg": 0.9
+                },
+                "baa93674ff0056e8": {
+                    "pb95": 1.62,
+                    "diesel": 1.99,
+                    "lpg": 0.9
+                },
+                "1096690a35a1ef9d": {
+                    "pb95": 1.62,
+                    "diesel": 1.99,
+                    "lpg": 0.9
+                },
+                "447b05afdd38ef1d": {
+                    "pb95": 1.62,
+                    "diesel": 1.99,
+                    "lpg": 0.9
+                },
+                "cc41ee9c8b23bb96": {
+                    "pb95": 1.62,
+                    "diesel": 1.99,
+                    "lpg": 0.9
+                },
+                "509da26d8a9cfaae": {
+                    "pb95": 1.62,
+                    "diesel": 1.99,
+                    "lpg": 0.9
+                },
+                "998db9ec13e97b87": {
+                    "lpg": 0.9
+                },
+                "27a9124c568c93c1": {
+                    "pb95": 1.62,
+                    "diesel": 1.99,
+                    "lpg": 0.9
+                },
+                "fae730c19bb27e18": {
+                    "pb95": 1.62,
+                    "diesel": 1.99,
+                    "lpg": 0.9
+                },
+                "dc08a56bc410aed7": {
+                    "pb95": 1.62,
+                    "diesel": 1.99,
+                    "lpg": 0.9
+                },
+                "37f68547c96901f0": {
+                    "pb95": 1.62,
+                    "diesel": 1.89,
+                    "lpg": 0.9
+                },
+                "05cf09a8bbfd482a": {
+                    "pb95": 1.62,
+                    "diesel": 1.99,
+                    "lpg": 0.9
+                },
+                "4374df6af57d9442": {
+                    "pb95": 1.62,
+                    "diesel": 1.99,
+                    "lpg": 0.9
+                },
+                "30609dbdb0c6da3d": {
+                    "pb95": 1.62,
+                    "diesel": 1.99,
+                    "lpg": 0.9
+                },
+                "60c013a12a117a53": {
+                    "pb95": 1.62,
+                    "diesel": 1.99,
+                    "lpg": 0.9
+                },
+                "33bfdb3067cf6ff4": {
+                    "lpg": 0.9
+                },
+                "ccd061823e705e71": {
+                    "pb95": 1.62,
+                    "diesel": 1.99,
+                    "lpg": 0.9
+                },
+                "191b51ae48b5a372": {
+                    "pb95": 1.62,
+                    "diesel": 1.99,
+                    "lpg": 0.9
+                },
+                "200003768d0a8ce6": {
+                    "pb95": 1.62,
+                    "diesel": 1.99,
+                    "lpg": 0.9
+                },
+                "3e205b01e072b4b9": {
+                    "pb95": 1.62,
+                    "diesel": 1.99,
+                    "lpg": 0.9
+                },
+                "24a15bf8d77d8d06": {
+                    "pb95": 1.62,
+                    "diesel": 1.99,
+                    "lpg": 0.9
+                },
+                "e59c5ac75b562712": {
+                    "lpg": 0.9
+                },
+                "9da6034dd6aaf937": {
+                    "pb95": 1.62,
+                    "diesel": 1.99,
+                    "lpg": 0.9
                 },
                 "c32323e3d11cba92": {
                     "pb95": 1.629,
