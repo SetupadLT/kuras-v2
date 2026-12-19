@@ -5,15 +5,15 @@
         "name": "Lietuvos energetikos agentūra (LEA)",
         "page_url": "https://degalukainos.ena.lt/",
         "source_date": "2026-12-19",
-        "generated_at": "2026-12-19T15:53:39+00:00",
-        "checksum_sha256": "a9951b4afc7a52470ea15cbafb2612e39a94ed4fbca73832af105a2d5004acde",
+        "generated_at": "2026-12-19T19:49:23+00:00",
+        "checksum_sha256": "4bb311d0550f417ed007aa092ab904eab9a1506cf6c517972e2740ca17639040",
         "parser_version": "lea-live-api-v2",
-        "source_updated_at": "2026-12-19T17:49:18+02:00"
+        "source_updated_at": "2026-12-19T20:21:56+02:00"
     },
     "summary": {
         "station_count": 758,
         "coordinate_count": 758,
-        "price_count": 510,
+        "price_count": 518,
         "fuels": [
             "pb95",
             "diesel",
@@ -8273,11 +8273,11 @@
             "latitude": 55.67039884,
             "longitude": 24.34842719,
             "prices": {
-                "pb95": 1.649,
+                "pb95": 1.674,
                 "diesel": 2.029
             },
             "price_updated_at": {
-                "pb95": "2026-12-19T17:14:16+02:00",
+                "pb95": "2026-12-19T19:29:36+02:00",
                 "diesel": "2026-12-19T17:14:16+02:00"
             },
             "unavailable_fuels": []
@@ -8292,11 +8292,11 @@
             "latitude": 55.6730312,
             "longitude": 24.33425114,
             "prices": {
-                "pb95": 1.649,
+                "pb95": 1.674,
                 "diesel": 2.029
             },
             "price_updated_at": {
-                "pb95": "2026-12-19T17:19:23+02:00",
+                "pb95": "2026-12-19T19:29:36+02:00",
                 "diesel": "2026-12-19T17:19:23+02:00"
             },
             "unavailable_fuels": []
@@ -11030,9 +11030,9 @@
                 "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-19T10:00:00+02:00",
-                "diesel": "2026-12-19T10:00:00+02:00",
-                "lpg": "2026-12-19T10:00:00+02:00"
+                "pb95": "2026-12-19T18:56:50+02:00",
+                "diesel": "2026-12-19T18:56:50+02:00",
+                "lpg": "2026-12-19T18:56:50+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11155,13 +11155,17 @@
             "municipality": "Prienų r. sav.",
             "latitude": 54.71394907,
             "longitude": 23.64977437,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel",
-                "lpg"
-            ]
+            "prices": {
+                "pb95": 1.769,
+                "diesel": 2.169,
+                "lpg": 1.11
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-19T19:57:35+02:00",
+                "diesel": "2026-12-19T19:57:35+02:00",
+                "lpg": "2026-12-19T19:57:35+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "6711a1441b345d33",
@@ -12013,13 +12017,17 @@
             "municipality": "Kauno r. sav.",
             "latitude": 54.95951291,
             "longitude": 24.03932068,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel",
-                "lpg"
-            ]
+            "prices": {
+                "pb95": 1.759,
+                "diesel": 2.159,
+                "lpg": 1.099
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-19T19:28:00+02:00",
+                "diesel": "2026-12-19T19:28:00+02:00",
+                "lpg": "2026-12-19T19:28:00+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "21e8b34eab3092dc",
@@ -12483,9 +12491,9 @@
                 "lpg": 1.019
             },
             "price_updated_at": {
-                "pb95": "2026-12-19T10:00:00+02:00",
-                "diesel": "2026-12-19T10:00:00+02:00",
-                "lpg": "2026-12-19T10:00:00+02:00"
+                "pb95": "2026-12-19T20:21:56+02:00",
+                "diesel": "2026-12-19T20:21:56+02:00",
+                "lpg": "2026-12-19T20:21:56+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12519,11 +12527,15 @@
             "municipality": "Telšių r. sav.",
             "latitude": 55.99322344,
             "longitude": 22.24030097,
-            "prices": [],
-            "price_updated_at": [],
+            "prices": {
+                "pb95": 1.729,
+                "diesel": 2.099
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-19T18:45:02+02:00",
+                "diesel": "2026-12-19T18:45:02+02:00"
+            },
             "unavailable_fuels": [
-                "pb95",
-                "diesel",
                 "lpg"
             ]
         },
