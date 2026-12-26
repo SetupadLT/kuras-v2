@@ -4,16 +4,16 @@
     "source": {
         "name": "Lietuvos energetikos agentūra (LEA)",
         "page_url": "https://degalukainos.ena.lt/",
-        "source_date": "2026-12-25",
-        "generated_at": "2026-12-25T20:52:46+00:00",
-        "checksum_sha256": "adafb6d53925258c26dfa4af64b149a160d1165798a40bd564f66af069a8c5bf",
+        "source_date": "2026-12-26",
+        "generated_at": "2026-12-26T14:13:04+00:00",
+        "checksum_sha256": "dd5fd336c8fef989bec1cdc0d8a5afd6e0c420fe3ea57cc3bcc74c50546261b2",
         "parser_version": "lea-live-api-v2",
-        "source_updated_at": "2026-12-25T18:57:14+02:00"
+        "source_updated_at": "2026-12-26T15:53:20+02:00"
     },
     "summary": {
         "station_count": 759,
         "coordinate_count": 759,
-        "price_count": 735,
+        "price_count": 700,
         "fuels": [
             "pb95",
             "diesel",
@@ -36,9 +36,9 @@
                 "lpg": 1.03
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -57,9 +57,9 @@
                 "lpg": 1.039
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -78,9 +78,9 @@
                 "lpg": 1
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -97,7 +97,7 @@
                 "pb95": 1.8
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -755,9 +755,9 @@
                 "lpg": 1.039
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -775,8 +775,8 @@
                 "diesel": 1.987
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -2387,9 +2387,9 @@
                 "lpg": 1.03
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -2408,9 +2408,9 @@
                 "lpg": 0.95
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -2429,9 +2429,9 @@
                 "lpg": 0.92
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -2450,9 +2450,9 @@
                 "lpg": 0.98
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -4364,17 +4364,13 @@
             "municipality": "Alytaus m. sav.",
             "latitude": 54.40818386,
             "longitude": 24.01664565,
-            "prices": {
-                "pb95": 1.56,
-                "diesel": 1.96,
-                "lpg": 0.96
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "5f7383c1cc4ee34d",
@@ -4386,16 +4382,16 @@
             "latitude": 55.2587905,
             "longitude": 23.49594104,
             "prices": {
-                "pb95": 1.639,
-                "diesel": 2.039,
-                "lpg": 1.039
+                "pb95": 1.659,
+                "diesel": 2.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T13:22:39+02:00",
+                "diesel": "2026-12-26T13:22:39+02:00"
             },
-            "unavailable_fuels": []
+            "unavailable_fuels": [
+                "lpg"
+            ]
         },
         {
             "id": "83047224c06953c7",
@@ -4407,14 +4403,14 @@
             "latitude": 56.20767348,
             "longitude": 24.7707614,
             "prices": {
-                "pb95": 1.599,
-                "diesel": 1.999,
-                "lpg": 0.99
+                "pb95": 1.619,
+                "diesel": 2.019,
+                "lpg": 1.01
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T13:15:51+02:00",
+                "diesel": "2026-12-26T13:15:51+02:00",
+                "lpg": "2026-12-26T13:15:51+02:00"
             },
             "unavailable_fuels": []
         },
@@ -4428,16 +4424,16 @@
             "latitude": 54.75348736,
             "longitude": 25.21176142,
             "prices": {
-                "pb95": 1.619,
-                "diesel": 2.019,
-                "lpg": 0.99
+                "pb95": 1.639,
+                "diesel": 2.039
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T13:02:35+02:00",
+                "diesel": "2026-12-26T13:24:25+02:00"
             },
-            "unavailable_fuels": []
+            "unavailable_fuels": [
+                "lpg"
+            ]
         },
         {
             "id": "66bb72470cdf726c",
@@ -4448,17 +4444,13 @@
             "municipality": "Kauno r. sav.",
             "latitude": 54.78374136,
             "longitude": 23.87666965,
-            "prices": {
-                "pb95": 1.619,
-                "diesel": 2.019,
-                "lpg": 0.99
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "36e8ec2a355fbc0c",
@@ -4470,12 +4462,12 @@
             "latitude": 55.07088633,
             "longitude": 24.25883229,
             "prices": {
-                "pb95": 1.599,
-                "diesel": 1.999
+                "pb95": 1.619,
+                "diesel": 2.019
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T13:07:04+02:00",
+                "diesel": "2026-12-26T13:07:04+02:00"
             },
             "unavailable_fuels": []
         },
@@ -4488,17 +4480,13 @@
             "municipality": "Klaipėdos r. sav.",
             "latitude": 55.7116895,
             "longitude": 21.26507038,
-            "prices": {
-                "pb95": 1.659,
-                "diesel": 2.059,
-                "lpg": 1.03
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "c85e24713e95f52d",
@@ -4510,16 +4498,16 @@
             "latitude": 55.19737936,
             "longitude": 23.62609323,
             "prices": {
-                "pb95": 1.639,
-                "diesel": 2.039,
-                "lpg": 1.039
+                "pb95": 1.659,
+                "diesel": 2.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T13:22:32+02:00",
+                "diesel": "2026-12-26T13:22:32+02:00"
             },
-            "unavailable_fuels": []
+            "unavailable_fuels": [
+                "lpg"
+            ]
         },
         {
             "id": "93e6bda7229cef14",
@@ -4531,16 +4519,15 @@
             "latitude": 54.86429653,
             "longitude": 24.4365125,
             "prices": {
-                "pb95": 1.619,
-                "diesel": 2.019,
-                "lpg": 0.99
+                "lpg": 1.01
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "lpg": "2026-12-26T13:07:34+02:00"
             },
-            "unavailable_fuels": []
+            "unavailable_fuels": [
+                "pb95",
+                "diesel"
+            ]
         },
         {
             "id": "5243dfb684df8a20",
@@ -4551,17 +4538,13 @@
             "municipality": "Klaipėdos r. sav.",
             "latitude": 55.79029011,
             "longitude": 21.14171224,
-            "prices": {
-                "pb95": 1.65,
-                "diesel": 2.05,
-                "lpg": 1.01
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "6df08f0b4b2371f9",
@@ -4572,17 +4555,13 @@
             "municipality": "Kauno m. sav.",
             "latitude": 54.85928939,
             "longitude": 23.83691046,
-            "prices": {
-                "pb95": 1.599,
-                "diesel": 1.999,
-                "lpg": 0.999
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "13827adf95e0d625",
@@ -4594,14 +4573,14 @@
             "latitude": 54.92181644,
             "longitude": 24.04739708,
             "prices": {
-                "pb95": 1.619,
-                "diesel": 1.999
+                "diesel": 2.019
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00"
+                "diesel": "2026-12-26T13:20:46+02:00"
             },
-            "unavailable_fuels": []
+            "unavailable_fuels": [
+                "pb95"
+            ]
         },
         {
             "id": "4b73e65239f8396a",
@@ -4612,17 +4591,13 @@
             "municipality": "Kauno m. sav.",
             "latitude": 54.90806211,
             "longitude": 23.99208918,
-            "prices": {
-                "pb95": 1.599,
-                "diesel": 1.999,
-                "lpg": 0.959
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "21fc02fbb34086c7",
@@ -4634,16 +4609,16 @@
             "latitude": 54.9323864,
             "longitude": 23.91794337,
             "prices": {
-                "pb95": 1.599,
-                "diesel": 1.999,
-                "lpg": 0.979
+                "pb95": 1.619,
+                "diesel": 2.019
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T13:10:02+02:00",
+                "diesel": "2026-12-26T13:10:01+02:00"
             },
-            "unavailable_fuels": []
+            "unavailable_fuels": [
+                "lpg"
+            ]
         },
         {
             "id": "a83d95e8a2872886",
@@ -4654,15 +4629,12 @@
             "municipality": "Kauno m. sav.",
             "latitude": 54.90102166,
             "longitude": 24.03125527,
-            "prices": {
-                "pb95": 1.59,
-                "diesel": 1.99
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel"
+            ]
         },
         {
             "id": "8cd87e89198f4547",
@@ -4674,14 +4646,14 @@
             "latitude": 54.92750478,
             "longitude": 23.97218798,
             "prices": {
-                "pb95": 1.619,
-                "diesel": 2.019,
-                "lpg": 0.999
+                "pb95": 1.629,
+                "diesel": 2.029,
+                "lpg": 1.019
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T13:18:08+02:00",
+                "diesel": "2026-12-26T13:18:08+02:00",
+                "lpg": "2026-12-26T13:18:09+02:00"
             },
             "unavailable_fuels": []
         },
@@ -4695,16 +4667,16 @@
             "latitude": 54.88508067,
             "longitude": 24.00607542,
             "prices": {
-                "pb95": 1.599,
-                "diesel": 1.999,
-                "lpg": 0.999
+                "pb95": 1.619,
+                "diesel": 2.019
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T13:12:22+02:00",
+                "diesel": "2026-12-26T13:12:22+02:00"
             },
-            "unavailable_fuels": []
+            "unavailable_fuels": [
+                "lpg"
+            ]
         },
         {
             "id": "343b87be7fa5e258",
@@ -4715,17 +4687,13 @@
             "municipality": "Kauno r. sav.",
             "latitude": 54.95162513,
             "longitude": 23.89359938,
-            "prices": {
-                "pb95": 1.659,
-                "diesel": 2.059,
-                "lpg": 1.039
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "a65deecf62518427",
@@ -4736,17 +4704,13 @@
             "municipality": "Klaipėdos m. sav.",
             "latitude": 55.66860732,
             "longitude": 21.15908678,
-            "prices": {
-                "pb95": 1.59,
-                "diesel": 1.99,
-                "lpg": 0.97
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "79b90097bfac27ba",
@@ -4757,17 +4721,13 @@
             "municipality": "Klaipėdos m. sav.",
             "latitude": 55.66121606,
             "longitude": 21.17621496,
-            "prices": {
-                "pb95": 1.59,
-                "diesel": 1.99,
-                "lpg": 0.97
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "2a823e5e12eb624b",
@@ -4778,15 +4738,12 @@
             "municipality": "Lazdijų r. sav.",
             "latitude": 54.17576376,
             "longitude": 23.48093878,
-            "prices": {
-                "pb95": 1.559,
-                "diesel": 1.959
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel"
+            ]
         },
         {
             "id": "65df7e3b27c0d9d5",
@@ -4797,17 +4754,13 @@
             "municipality": "Trakų r. sav.",
             "latitude": 54.64344711,
             "longitude": 25.05337226,
-            "prices": {
-                "pb95": 1.63,
-                "diesel": 2.03,
-                "lpg": 1.039
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "5a8d9a057ab33be7",
@@ -4819,16 +4772,16 @@
             "latitude": 54.87343023,
             "longitude": 25.07348259,
             "prices": {
-                "pb95": 1.639,
-                "diesel": 2.039,
-                "lpg": 1.019
+                "pb95": 1.659,
+                "diesel": 2.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T13:03:02+02:00",
+                "diesel": "2026-12-26T13:24:31+02:00"
             },
-            "unavailable_fuels": []
+            "unavailable_fuels": [
+                "lpg"
+            ]
         },
         {
             "id": "1f233dac61b0d06f",
@@ -4839,17 +4792,13 @@
             "municipality": "Marijampolės sav.",
             "latitude": 54.5651634,
             "longitude": 23.3685594,
-            "prices": {
-                "pb95": 1.599,
-                "diesel": 1.999,
-                "lpg": 0.99
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "7afca2aa34d10dad",
@@ -4860,17 +4809,13 @@
             "municipality": "Kauno r. sav.",
             "latitude": 54.8095364,
             "longitude": 23.8537512,
-            "prices": {
-                "pb95": 1.639,
-                "diesel": 2.039,
-                "lpg": 1.01
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "4415e3d229c6183f",
@@ -4881,15 +4826,12 @@
             "municipality": "Vilniaus r. sav.",
             "latitude": 54.54956282,
             "longitude": 25.67990653,
-            "prices": {
-                "pb95": 1.719,
-                "diesel": 2.119
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel"
+            ]
         },
         {
             "id": "f24fd04f49608a11",
@@ -4901,14 +4843,14 @@
             "latitude": 55.73193471,
             "longitude": 24.34074924,
             "prices": {
-                "pb95": 1.599,
-                "diesel": 1.999,
-                "lpg": 0.99
+                "pb95": 1.619,
+                "diesel": 2.019,
+                "lpg": 1
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T13:18:54+02:00",
+                "diesel": "2026-12-26T13:18:54+02:00",
+                "lpg": "2026-12-26T13:18:55+02:00"
             },
             "unavailable_fuels": []
         },
@@ -4922,16 +4864,16 @@
             "latitude": 55.71017122,
             "longitude": 24.37247296,
             "prices": {
-                "pb95": 1.599,
-                "diesel": 1.999,
-                "lpg": 0.99
+                "pb95": 1.619,
+                "lpg": 1.01
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T13:19:21+02:00",
+                "lpg": "2026-12-26T13:19:22+02:00"
             },
-            "unavailable_fuels": []
+            "unavailable_fuels": [
+                "diesel"
+            ]
         },
         {
             "id": "14c8bfe108c53ecd",
@@ -4942,17 +4884,13 @@
             "municipality": "Pasvalio r. sav.",
             "latitude": 56.06369768,
             "longitude": 24.42631703,
-            "prices": {
-                "pb95": 1.619,
-                "diesel": 2.019,
-                "lpg": 0.99
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "3fc53aade6c9318a",
@@ -4963,17 +4901,13 @@
             "municipality": "Marijampolės sav.",
             "latitude": 54.59288028,
             "longitude": 23.3895944,
-            "prices": {
-                "pb95": 1.559,
-                "diesel": 1.959,
-                "lpg": 0.969
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "eaf8d24d1c422747",
@@ -4985,14 +4919,14 @@
             "latitude": 55.80188334,
             "longitude": 23.56395801,
             "prices": {
-                "pb95": 1.599,
-                "diesel": 1.999,
-                "lpg": 0.99
+                "pb95": 1.609,
+                "diesel": 2.009,
+                "lpg": 1
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T13:16:36+02:00",
+                "diesel": "2026-12-26T13:16:35+02:00",
+                "lpg": "2026-12-26T13:16:36+02:00"
             },
             "unavailable_fuels": []
         },
@@ -5006,16 +4940,16 @@
             "latitude": 55.27820222,
             "longitude": 23.34160651,
             "prices": {
-                "pb95": 1.619,
-                "diesel": 2.019,
-                "lpg": 1.019
+                "pb95": 1.639,
+                "diesel": 2.039
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T13:22:47+02:00",
+                "diesel": "2026-12-26T13:22:47+02:00"
             },
-            "unavailable_fuels": []
+            "unavailable_fuels": [
+                "lpg"
+            ]
         },
         {
             "id": "c5d67ae437cba521",
@@ -5026,17 +4960,13 @@
             "municipality": "Trakų r. sav.",
             "latitude": 54.70748538,
             "longitude": 24.99602824,
-            "prices": {
-                "pb95": 1.61,
-                "diesel": 2.01,
-                "lpg": 1.01
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "8a47c0cda15e6051",
@@ -5047,17 +4977,13 @@
             "municipality": "Pasvalio r. sav.",
             "latitude": 55.90641342,
             "longitude": 24.33865077,
-            "prices": {
-                "pb95": 1.639,
-                "diesel": 2.039,
-                "lpg": 1.01
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "36a96d3b163bc92f",
@@ -5068,17 +4994,13 @@
             "municipality": "Marijampolės sav.",
             "latitude": 54.55838998,
             "longitude": 23.27509219,
-            "prices": {
-                "pb95": 1.559,
-                "diesel": 1.959,
-                "lpg": 0.969
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "cc6aebfb63213569",
@@ -5090,16 +5012,15 @@
             "latitude": 54.65794056,
             "longitude": 23.03319489,
             "prices": {
-                "pb95": 1.619,
-                "diesel": 2.019,
-                "lpg": 0.99
+                "lpg": 1.01
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "lpg": "2026-12-26T13:20:16+02:00"
             },
-            "unavailable_fuels": []
+            "unavailable_fuels": [
+                "pb95",
+                "diesel"
+            ]
         },
         {
             "id": "f5a84b01e84cdd78",
@@ -5110,17 +5031,13 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.62279493,
             "longitude": 25.10535095,
-            "prices": {
-                "pb95": 1.639,
-                "diesel": 2.039,
-                "lpg": 1.039
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "674fb4cf450717ed",
@@ -5131,17 +5048,13 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.73986548,
             "longitude": 25.27610011,
-            "prices": {
-                "pb95": 1.599,
-                "diesel": 1.999,
-                "lpg": 0.979
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "99778a8c4eb62146",
@@ -5152,17 +5065,13 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.71780979,
             "longitude": 25.29570785,
-            "prices": {
-                "pb95": 1.599,
-                "diesel": 1.999,
-                "lpg": 0.999
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "5c23063e762cb56d",
@@ -5173,17 +5082,13 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.62720828,
             "longitude": 25.14897108,
-            "prices": {
-                "pb95": 1.599,
-                "diesel": 1.999,
-                "lpg": 0.999
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "f8ca503867d1090d",
@@ -5194,17 +5099,13 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.72347679,
             "longitude": 25.23316721,
-            "prices": {
-                "pb95": 1.599,
-                "diesel": 1.999,
-                "lpg": 0.999
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "eb22e9144008aade",
@@ -5215,17 +5116,13 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.65275983,
             "longitude": 25.30571446,
-            "prices": {
-                "pb95": 1.619,
-                "diesel": 2.019,
-                "lpg": 0.99
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "03e0524d5e55463a",
@@ -5236,17 +5133,13 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.7104024,
             "longitude": 25.16198676,
-            "prices": {
-                "pb95": 1.579,
-                "diesel": 1.979,
-                "lpg": 0.99
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "9a9826e5e5b5d14e",
@@ -5257,17 +5150,13 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.64104106,
             "longitude": 25.18403844,
-            "prices": {
-                "pb95": 1.599,
-                "diesel": 1.999,
-                "lpg": 0.999
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "63f2ce71fc986b88",
@@ -5278,17 +5167,13 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.66843137,
             "longitude": 25.11165178,
-            "prices": {
-                "pb95": 1.639,
-                "diesel": 2.039,
-                "lpg": 1.03
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "0f54c10e00077f71",
@@ -5299,17 +5184,13 @@
             "municipality": "Šiaulių m. sav.",
             "latitude": 55.89892732,
             "longitude": 23.27165395,
-            "prices": {
-                "pb95": 1.619,
-                "diesel": 2.019,
-                "lpg": 0.99
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "2a9795aa41029704",
@@ -5321,14 +5202,14 @@
             "latitude": 55.66976948,
             "longitude": 24.34633601,
             "prices": {
-                "pb95": 1.619,
-                "diesel": 2.019,
-                "lpg": 0.999
+                "pb95": 1.639,
+                "diesel": 2.039,
+                "lpg": 1.019
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T13:17:24+02:00",
+                "diesel": "2026-12-26T13:17:24+02:00",
+                "lpg": "2026-12-26T13:17:24+02:00"
             },
             "unavailable_fuels": []
         },
@@ -5342,14 +5223,14 @@
             "latitude": 55.34875031,
             "longitude": 21.46922756,
             "prices": {
-                "pb95": 1.59,
-                "diesel": 1.99,
-                "lpg": 0.99
+                "pb95": 1.6,
+                "diesel": 2,
+                "lpg": 1.01
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T13:22:01+02:00",
+                "diesel": "2026-12-26T13:22:01+02:00",
+                "lpg": "2026-12-26T13:22:01+02:00"
             },
             "unavailable_fuels": []
         },
@@ -5363,16 +5244,16 @@
             "latitude": 54.9719611,
             "longitude": 23.85907355,
             "prices": {
-                "pb95": 1.619,
-                "diesel": 2.019,
-                "lpg": 1.019
+                "pb95": 1.639,
+                "diesel": 2.039
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T13:22:55+02:00",
+                "diesel": "2026-12-26T13:22:55+02:00"
             },
-            "unavailable_fuels": []
+            "unavailable_fuels": [
+                "lpg"
+            ]
         },
         {
             "id": "14e2d67277063647",
@@ -5383,17 +5264,13 @@
             "municipality": "Marijampolės sav.",
             "latitude": 54.55798992,
             "longitude": 23.65629681,
-            "prices": {
-                "pb95": 1.63,
-                "diesel": 2.03,
-                "lpg": 1.01
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "facae8f68216b165",
@@ -5410,9 +5287,9 @@
                 "lpg": 1.03
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -5431,9 +5308,9 @@
                 "lpg": 1.02
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -5452,9 +5329,9 @@
                 "lpg": 1.02
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -5473,9 +5350,9 @@
                 "lpg": 1.02
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -5494,9 +5371,9 @@
                 "lpg": 1.02
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -5515,9 +5392,9 @@
                 "lpg": 1.02
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -5535,8 +5412,8 @@
                 "diesel": 2.01
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -5555,9 +5432,9 @@
                 "lpg": 1.01
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -5575,8 +5452,8 @@
                 "diesel": 2.019
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -5595,9 +5472,9 @@
                 "lpg": 1.02
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -6202,9 +6079,9 @@
                 "lpg": 0.94
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -6223,9 +6100,9 @@
                 "lpg": 0.94
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -6244,9 +6121,9 @@
                 "lpg": 0.94
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -6485,9 +6362,9 @@
                 "lpg": 1.1
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -6599,9 +6476,9 @@
                 "lpg": 1.05
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -6620,9 +6497,9 @@
                 "lpg": 1.01
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -6641,9 +6518,9 @@
                 "lpg": 1
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -6662,9 +6539,9 @@
                 "lpg": 1
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -7067,11 +6944,14 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.68085604,
             "longitude": 25.2076123,
-            "prices": [],
-            "price_updated_at": [],
+            "prices": {
+                "diesel": 2.029
+            },
+            "price_updated_at": {
+                "diesel": "2026-12-26T11:39:14+02:00"
+            },
             "unavailable_fuels": [
-                "pb95",
-                "diesel"
+                "pb95"
             ]
         },
         {
@@ -7099,11 +6979,14 @@
             "municipality": "Kauno m. sav.",
             "latitude": 54.92621497,
             "longitude": 24.06032415,
-            "prices": [],
-            "price_updated_at": [],
+            "prices": {
+                "diesel": 1.954
+            },
+            "price_updated_at": {
+                "diesel": "2026-12-26T11:54:15+02:00"
+            },
             "unavailable_fuels": [
-                "pb95",
-                "diesel"
+                "pb95"
             ]
         },
         {
@@ -7132,14 +7015,14 @@
             "latitude": 55.73066174,
             "longitude": 24.31609133,
             "prices": {
-                "pb95": 1.619,
-                "diesel": 1.999
+                "diesel": 2.014
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T13:49:15+02:00",
-                "diesel": "2026-12-25T13:49:15+02:00"
+                "diesel": "2026-12-26T11:49:14+02:00"
             },
-            "unavailable_fuels": []
+            "unavailable_fuels": [
+                "pb95"
+            ]
         },
         {
             "id": "51f545f400823109",
@@ -7150,15 +7033,12 @@
             "municipality": "Klaipėdos m. sav.",
             "latitude": 55.69313682,
             "longitude": 21.17500963,
-            "prices": {
-                "pb95": 1.589,
-                "diesel": 1.989
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T13:44:16+02:00",
-                "diesel": "2026-12-25T13:44:16+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel"
+            ]
         },
         {
             "id": "bb9a5493583ceb3d",
@@ -7185,12 +7065,15 @@
             "municipality": "Kauno m. sav.",
             "latitude": 54.91624068,
             "longitude": 23.95403333,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.609,
+                "diesel": 2.009
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:49:14+02:00",
+                "diesel": "2026-12-26T11:49:14+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "b4bbc2b804a579bd",
@@ -7218,12 +7101,12 @@
             "latitude": 55.92929146,
             "longitude": 23.29432274,
             "prices": {
-                "pb95": 1.614,
-                "diesel": 2.009
+                "pb95": 1.619,
+                "diesel": 2.019
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T13:44:16+02:00",
-                "diesel": "2026-12-25T14:04:18+02:00"
+                "pb95": "2026-12-26T11:44:15+02:00",
+                "diesel": "2026-12-26T11:49:14+02:00"
             },
             "unavailable_fuels": []
         },
@@ -7236,12 +7119,15 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.6213243,
             "longitude": 25.24291719,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.679,
+                "diesel": 2.034
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:39:14+02:00",
+                "diesel": "2026-12-26T11:39:14+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "cf5305f5cfa7e053",
@@ -7284,12 +7170,15 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.7361926,
             "longitude": 25.23107129,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.599,
+                "diesel": 1.989
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:39:14+02:00",
+                "diesel": "2026-12-26T11:39:14+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "2261956b23fee776",
@@ -7300,15 +7189,12 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.65831512,
             "longitude": 25.15884432,
-            "prices": {
-                "pb95": 1.644,
-                "diesel": 2.034
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T13:49:15+02:00",
-                "diesel": "2026-12-25T13:49:16+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel"
+            ]
         },
         {
             "id": "4d371769e66b78fa",
@@ -7319,12 +7205,15 @@
             "municipality": "Šiaulių m. sav.",
             "latitude": 55.90607227,
             "longitude": 23.25950627,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.589,
+                "diesel": 1.989
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:44:15+02:00",
+                "diesel": "2026-12-26T11:44:15+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "09cec8dce0cfbe40",
@@ -7335,12 +7224,15 @@
             "municipality": "Panevėžio m. sav.",
             "latitude": 55.72842472,
             "longitude": 24.33235879,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.629,
+                "diesel": 2.029
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:49:14+02:00",
+                "diesel": "2026-12-26T11:49:14+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "afb8a7b62b16c7e9",
@@ -7351,11 +7243,14 @@
             "municipality": "Kauno m. sav.",
             "latitude": 54.93142643,
             "longitude": 23.9508213,
-            "prices": [],
-            "price_updated_at": [],
+            "prices": {
+                "diesel": 1.999
+            },
+            "price_updated_at": {
+                "diesel": "2026-12-26T11:49:14+02:00"
+            },
             "unavailable_fuels": [
-                "pb95",
-                "diesel"
+                "pb95"
             ]
         },
         {
@@ -7383,12 +7278,15 @@
             "municipality": "Kauno m. sav.",
             "latitude": 54.91330579,
             "longitude": 23.91162096,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.579,
+                "diesel": 1.969
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:54:15+02:00",
+                "diesel": "2026-12-26T11:54:15+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "ede6dce5ac6d96a4",
@@ -7399,11 +7297,14 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.71560308,
             "longitude": 25.22894257,
-            "prices": [],
-            "price_updated_at": [],
+            "prices": {
+                "diesel": 1.999
+            },
+            "price_updated_at": {
+                "diesel": "2026-12-26T11:39:14+02:00"
+            },
             "unavailable_fuels": [
-                "pb95",
-                "diesel"
+                "pb95"
             ]
         },
         {
@@ -7462,12 +7363,15 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.67162,
             "longitude": 25.27010479,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.644,
+                "diesel": 2.044
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:39:14+02:00",
+                "diesel": "2026-12-26T11:39:14+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "6afa2e5aeeb18c62",
@@ -7494,12 +7398,15 @@
             "municipality": "Panevėžio m. sav.",
             "latitude": 55.72778019,
             "longitude": 24.34883948,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.629,
+                "diesel": 2.029
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:49:14+02:00",
+                "diesel": "2026-12-26T11:49:14+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "e1e5678e3b6aa3de",
@@ -7510,12 +7417,15 @@
             "municipality": "Kauno m. sav.",
             "latitude": 54.93617743,
             "longitude": 23.88528448,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.579,
+                "diesel": 1.979
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T14:59:12+02:00",
+                "diesel": "2026-12-26T11:49:14+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "0fd3ae80eedc40e9",
@@ -7575,12 +7485,12 @@
             "latitude": 54.67343871,
             "longitude": 25.22405147,
             "prices": {
-                "pb95": 1.634,
-                "diesel": 2.024
+                "pb95": 1.644,
+                "diesel": 2.034
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T14:24:17+02:00",
-                "diesel": "2026-12-25T14:24:17+02:00"
+                "pb95": "2026-12-26T11:39:14+02:00",
+                "diesel": "2026-12-26T11:39:14+02:00"
             },
             "unavailable_fuels": []
         },
@@ -7593,12 +7503,15 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.71195348,
             "longitude": 25.2930421,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.579,
+                "diesel": 1.979
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:54:15+02:00",
+                "diesel": "2026-12-26T11:54:15+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "2581863e524a1ea1",
@@ -7641,12 +7554,15 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.70674499,
             "longitude": 25.30416264,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.589,
+                "diesel": 1.989
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:54:15+02:00",
+                "diesel": "2026-12-26T11:54:15+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "a51b3045cad97b36",
@@ -7657,12 +7573,15 @@
             "municipality": "Molėtų r. sav.",
             "latitude": 55.22158553,
             "longitude": 25.43648772,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.659,
+                "diesel": 2.019
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T12:14:09+02:00",
+                "diesel": "2026-12-26T12:14:09+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "2224b806ce53a44d",
@@ -7737,11 +7656,14 @@
             "municipality": "Švenčionių r. sav.",
             "latitude": 54.97878559,
             "longitude": 25.75627752,
-            "prices": [],
-            "price_updated_at": [],
+            "prices": {
+                "diesel": 2.049
+            },
+            "price_updated_at": {
+                "diesel": "2026-12-26T12:09:09+02:00"
+            },
             "unavailable_fuels": [
-                "pb95",
-                "diesel"
+                "pb95"
             ]
         },
         {
@@ -7753,12 +7675,15 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.66800392,
             "longitude": 25.264745,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.644,
+                "diesel": 2.044
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:39:14+02:00",
+                "diesel": "2026-12-26T11:39:14+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "11211063ba4fcc53",
@@ -7770,14 +7695,14 @@
             "latitude": 56.11515934,
             "longitude": 24.47056855,
             "prices": {
-                "pb95": 1.649
+                "pb95": 1.674,
+                "diesel": 2.074
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T13:44:16+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00"
             },
-            "unavailable_fuels": [
-                "diesel"
-            ]
+            "unavailable_fuels": []
         },
         {
             "id": "6951e5449ef4d4f6",
@@ -7804,12 +7729,15 @@
             "municipality": "Jonavos r. sav.",
             "latitude": 55.09548702,
             "longitude": 24.312631,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.629,
+                "diesel": 2.029
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T12:09:09+02:00",
+                "diesel": "2026-12-26T12:09:09+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "72337ca0a53e3d27",
@@ -7820,12 +7748,15 @@
             "municipality": "Kauno m. sav.",
             "latitude": 54.90996075,
             "longitude": 23.98372534,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.589,
+                "diesel": 1.989
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:49:13+02:00",
+                "diesel": "2026-12-26T11:49:14+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "c2cabb34b292fda9",
@@ -7836,12 +7767,15 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.67723152,
             "longitude": 25.25564009,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.684,
+                "diesel": 2.084
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:44:15+02:00",
+                "diesel": "2026-12-26T11:44:15+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "7a4d316291b3a2b3",
@@ -7853,14 +7787,14 @@
             "latitude": 55.81393383,
             "longitude": 23.54574116,
             "prices": {
-                "diesel": 2.044
+                "pb95": 1.614,
+                "diesel": 2.029
             },
             "price_updated_at": {
-                "diesel": "2026-12-25T17:04:18+02:00"
+                "pb95": "2026-12-26T12:09:09+02:00",
+                "diesel": "2026-12-26T12:09:09+02:00"
             },
-            "unavailable_fuels": [
-                "pb95"
-            ]
+            "unavailable_fuels": []
         },
         {
             "id": "b2a06484accb62bc",
@@ -7871,12 +7805,15 @@
             "municipality": "Kauno r. sav.",
             "latitude": 54.94834483,
             "longitude": 24.01782278,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.614,
+                "diesel": 2.014
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:54:15+02:00",
+                "diesel": "2026-12-26T11:54:15+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "325df49f668b21c4",
@@ -7919,12 +7856,15 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.70159069,
             "longitude": 25.2637035,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.634,
+                "diesel": 2.024
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:44:15+02:00",
+                "diesel": "2026-12-26T11:44:15+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "91c6d8f75f9277b1",
@@ -7951,12 +7891,15 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.75488718,
             "longitude": 25.27125497,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.569,
+                "diesel": 1.969
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:54:15+02:00",
+                "diesel": "2026-12-26T11:54:15+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "244a04f9ce50f9c3",
@@ -7967,15 +7910,12 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.64420273,
             "longitude": 25.20700105,
-            "prices": {
-                "pb95": 1.589,
-                "diesel": 1.989
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T11:01:24+02:00",
-                "diesel": "2026-12-25T11:01:24+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel"
+            ]
         },
         {
             "id": "847fc0308dbb913e",
@@ -8018,12 +7958,15 @@
             "municipality": "Klaipėdos m. sav.",
             "latitude": 55.67008471,
             "longitude": 21.19290936,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.599,
+                "diesel": 1.989
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:44:15+02:00",
+                "diesel": "2026-12-26T11:44:15+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "ca54d0638edd923b",
@@ -8034,10 +7977,13 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.7215145,
             "longitude": 25.25609519,
-            "prices": [],
-            "price_updated_at": [],
+            "prices": {
+                "pb95": 1.589
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:44:15+02:00"
+            },
             "unavailable_fuels": [
-                "pb95",
                 "diesel"
             ]
         },
@@ -8050,12 +7996,15 @@
             "municipality": "Marijampolės sav.",
             "latitude": 54.5603953,
             "longitude": 23.36592312,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.589,
+                "diesel": 1.989
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T12:09:09+02:00",
+                "diesel": "2026-12-26T12:09:09+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "8232aa9ff4e937d0",
@@ -8066,12 +8015,15 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.6767547,
             "longitude": 25.30961868,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.619,
+                "diesel": 2.019
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:59:06+02:00",
+                "diesel": "2026-12-26T11:59:06+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "a08910839f53ee53",
@@ -8114,12 +8066,15 @@
             "municipality": "Kauno m. sav.",
             "latitude": 54.91210539,
             "longitude": 23.97261751,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.599,
+                "diesel": 1.999
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:49:14+02:00",
+                "diesel": "2026-12-26T11:49:14+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "3ec6f842b8e7f789",
@@ -8130,10 +8085,13 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.71389839,
             "longitude": 25.20897449,
-            "prices": [],
-            "price_updated_at": [],
+            "prices": {
+                "pb95": 1.619
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:44:15+02:00"
+            },
             "unavailable_fuels": [
-                "pb95",
                 "diesel"
             ]
         },
@@ -8146,12 +8104,15 @@
             "municipality": "Marijampolės sav.",
             "latitude": 54.56257376,
             "longitude": 23.33242248,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.594,
+                "diesel": 1.994
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T12:09:09+02:00",
+                "diesel": "2026-12-26T12:09:09+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "0d47d180e8fdf145",
@@ -8178,11 +8139,14 @@
             "municipality": "Telšių r. sav.",
             "latitude": 56.00499642,
             "longitude": 22.24023016,
-            "prices": [],
-            "price_updated_at": [],
+            "prices": {
+                "diesel": 1.999
+            },
+            "price_updated_at": {
+                "diesel": "2026-12-26T12:09:09+02:00"
+            },
             "unavailable_fuels": [
-                "pb95",
-                "diesel"
+                "pb95"
             ]
         },
         {
@@ -8194,12 +8158,15 @@
             "municipality": "Šiaulių m. sav.",
             "latitude": 55.92028679,
             "longitude": 23.29299782,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.599,
+                "diesel": 1.989
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:44:15+02:00",
+                "diesel": "2026-12-26T11:44:15+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "e6b114f67c0b9dce",
@@ -8210,12 +8177,15 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.62430171,
             "longitude": 25.11168144,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.659,
+                "diesel": 2.049
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:44:15+02:00",
+                "diesel": "2026-12-26T11:44:15+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "1aeec9c21e9839b0",
@@ -8226,12 +8196,15 @@
             "municipality": "Kauno m. sav.",
             "latitude": 54.89482331,
             "longitude": 23.94423536,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.644,
+                "diesel": 2.029
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:49:14+02:00",
+                "diesel": "2026-12-26T11:49:14+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "bd36c963be5af744",
@@ -8242,10 +8215,13 @@
             "municipality": "Ukmergės r. sav.",
             "latitude": 55.24205427,
             "longitude": 24.74290832,
-            "prices": [],
-            "price_updated_at": [],
+            "prices": {
+                "pb95": 1.599
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T12:04:11+02:00"
+            },
             "unavailable_fuels": [
-                "pb95",
                 "diesel"
             ]
         },
@@ -8306,12 +8282,15 @@
             "municipality": "Panevėžio r. sav.",
             "latitude": 55.67039884,
             "longitude": 24.34842719,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.644,
+                "diesel": 2.044
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T12:14:09+02:00",
+                "diesel": "2026-12-26T12:14:09+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "1850c099dd0526f2",
@@ -8322,12 +8301,15 @@
             "municipality": "Panevėžio r. sav.",
             "latitude": 55.6730312,
             "longitude": 24.33425114,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.644,
+                "diesel": 2.044
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T12:14:09+02:00",
+                "diesel": "2026-12-26T12:14:09+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "21691c4ef12e6e0a",
@@ -8338,12 +8320,15 @@
             "municipality": "Šilalės r. sav.",
             "latitude": 55.52118315,
             "longitude": 22.36597948,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.664,
+                "diesel": 2.079
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T12:09:09+02:00",
+                "diesel": "2026-12-26T12:09:09+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "12b27127a824edf2",
@@ -8354,12 +8339,15 @@
             "municipality": "Klaipėdos m. sav.",
             "latitude": 55.67296055,
             "longitude": 21.20099933,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.599,
+                "diesel": 1.989
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:44:15+02:00",
+                "diesel": "2026-12-26T11:44:15+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "4b5b07b916a186fb",
@@ -8386,12 +8374,15 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.70411134,
             "longitude": 25.26689437,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.634,
+                "diesel": 2.024
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:44:15+02:00",
+                "diesel": "2026-12-26T11:44:15+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "195d5e77e1f86f7c",
@@ -8402,12 +8393,15 @@
             "municipality": "Kauno m. sav.",
             "latitude": 54.92551059,
             "longitude": 23.89179378,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.599,
+                "diesel": 1.999
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:54:15+02:00",
+                "diesel": "2026-12-26T11:54:15+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "6f8f88ab31d9fb2d",
@@ -8418,12 +8412,15 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.7175698,
             "longitude": 25.30451201,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.599,
+                "diesel": 1.999
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T12:14:09+02:00",
+                "diesel": "2026-12-26T12:14:09+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "3cd539231570cfda",
@@ -8434,12 +8431,15 @@
             "municipality": "Vilniaus m. sav.",
             "latitude": 54.65654975,
             "longitude": 25.29212601,
-            "prices": [],
-            "price_updated_at": [],
-            "unavailable_fuels": [
-                "pb95",
-                "diesel"
-            ]
+            "prices": {
+                "pb95": 1.614,
+                "diesel": 2.014
+            },
+            "price_updated_at": {
+                "pb95": "2026-12-26T11:44:15+02:00",
+                "diesel": "2026-12-26T11:44:15+02:00"
+            },
+            "unavailable_fuels": []
         },
         {
             "id": "33a416406485439e",
@@ -9030,9 +9030,9 @@
                 "lpg": 1.056
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -9085,9 +9085,9 @@
                 "lpg": 1.05
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -9104,7 +9104,7 @@
                 "lpg": 0.96
             },
             "price_updated_at": {
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -9121,7 +9121,7 @@
                 "lpg": 0.97
             },
             "price_updated_at": {
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -9138,7 +9138,7 @@
                 "lpg": 1.06
             },
             "price_updated_at": {
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -9156,8 +9156,8 @@
                 "diesel": 2.08
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -9176,9 +9176,9 @@
                 "lpg": 0.99
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -9197,9 +9197,9 @@
                 "lpg": 1.02
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10006,9 +10006,9 @@
                 "lpg": 0.999
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10026,8 +10026,8 @@
                 "diesel": 1.959
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10046,9 +10046,9 @@
                 "lpg": 0.999
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10067,9 +10067,9 @@
                 "lpg": 0.999
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10088,9 +10088,9 @@
                 "lpg": 0.999
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10109,9 +10109,9 @@
                 "lpg": 0.999
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10130,9 +10130,9 @@
                 "lpg": 0.999
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10151,9 +10151,9 @@
                 "lpg": 0.999
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10172,9 +10172,9 @@
                 "lpg": 0.999
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10193,9 +10193,9 @@
                 "lpg": 0.999
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10214,9 +10214,9 @@
                 "lpg": 0.999
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10235,9 +10235,9 @@
                 "lpg": 0.999
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10256,9 +10256,9 @@
                 "lpg": 0.999
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10271,17 +10271,13 @@
             "municipality": "Druskininkų sav.",
             "latitude": 53.99029291,
             "longitude": 24.00567101,
-            "prices": {
-                "pb95": 1.67,
-                "diesel": 2.07,
-                "lpg": 1.04
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel",
+                "lpg"
+            ]
         },
         {
             "id": "15143130448f1a72",
@@ -10324,15 +10320,12 @@
             "municipality": "Kauno m. sav.",
             "latitude": 54.91430858,
             "longitude": 23.88772017,
-            "prices": {
-                "pb95": 1.58,
-                "diesel": 1.98
-            },
-            "price_updated_at": {
-                "pb95": "2026-12-25T12:16:25+02:00",
-                "diesel": "2026-12-25T12:16:25+02:00"
-            },
-            "unavailable_fuels": []
+            "prices": [],
+            "price_updated_at": [],
+            "unavailable_fuels": [
+                "pb95",
+                "diesel"
+            ]
         },
         {
             "id": "91d885a12b28824d",
@@ -10553,9 +10546,9 @@
                 "lpg": 0.98
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10574,9 +10567,9 @@
                 "lpg": 1.08
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10611,8 +10604,8 @@
                 "diesel": 2.2
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10629,7 +10622,7 @@
                 "diesel": 1.999
             },
             "price_updated_at": {
-                "diesel": "2026-12-25T10:00:00+02:00"
+                "diesel": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10648,9 +10641,9 @@
                 "lpg": 1.079
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10669,9 +10662,9 @@
                 "lpg": 1.079
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10690,9 +10683,9 @@
                 "lpg": 1.08
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10711,9 +10704,9 @@
                 "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10732,9 +10725,9 @@
                 "lpg": 1.079
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10753,9 +10746,9 @@
                 "lpg": 1.079
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10774,9 +10767,9 @@
                 "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10795,9 +10788,9 @@
                 "lpg": 1.049
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10816,9 +10809,9 @@
                 "lpg": 1.049
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10837,9 +10830,9 @@
                 "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T17:05:17+02:00",
-                "diesel": "2026-12-25T17:05:17+02:00",
-                "lpg": "2026-12-25T17:05:17+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10858,9 +10851,9 @@
                 "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T11:24:17+02:00",
-                "diesel": "2026-12-25T11:24:17+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10879,9 +10872,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10900,9 +10893,9 @@
                 "lpg": 1.119
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10921,9 +10914,9 @@
                 "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T15:53:20+02:00",
+                "diesel": "2026-12-26T15:53:20+02:00",
+                "lpg": "2026-12-26T15:53:20+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10942,9 +10935,9 @@
                 "lpg": 1.089
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10963,9 +10956,9 @@
                 "lpg": 1.089
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10984,9 +10977,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11005,9 +10998,9 @@
                 "lpg": 1.079
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11026,9 +11019,9 @@
                 "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11047,9 +11040,9 @@
                 "lpg": 1.119
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11068,9 +11061,9 @@
                 "lpg": 1.029
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11089,9 +11082,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11105,14 +11098,14 @@
             "latitude": 55.47781665,
             "longitude": 25.58151852,
             "prices": {
-                "pb95": 1.699,
-                "diesel": 2.099,
+                "pb95": 1.669,
+                "diesel": 2.079,
                 "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T18:00:17+02:00",
-                "diesel": "2026-12-25T18:00:17+02:00",
-                "lpg": "2026-12-25T18:00:17+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11131,9 +11124,9 @@
                 "lpg": 1.119
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T14:24:22+02:00",
-                "diesel": "2026-12-25T14:24:22+02:00",
-                "lpg": "2026-12-25T14:24:22+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11152,9 +11145,9 @@
                 "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11173,9 +11166,9 @@
                 "lpg": 1.11
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11194,9 +11187,9 @@
                 "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11215,9 +11208,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11236,9 +11229,9 @@
                 "lpg": 1.079
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11257,9 +11250,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11278,9 +11271,9 @@
                 "lpg": 1.119
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11299,9 +11292,9 @@
                 "lpg": 0.999
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11320,9 +11313,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11341,9 +11334,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11361,8 +11354,8 @@
                 "diesel": 2.169
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11381,9 +11374,9 @@
                 "lpg": 1.119
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11402,9 +11395,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11423,9 +11416,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11444,9 +11437,9 @@
                 "lpg": 1.119
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11465,9 +11458,9 @@
                 "lpg": 1.039
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11486,9 +11479,9 @@
                 "lpg": 1.039
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11506,8 +11499,8 @@
                 "diesel": 2.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11526,9 +11519,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11547,9 +11540,9 @@
                 "lpg": 1.119
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11568,9 +11561,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11589,9 +11582,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11610,9 +11603,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11631,9 +11624,9 @@
                 "lpg": 1.039
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11652,9 +11645,9 @@
                 "lpg": 1.069
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11673,9 +11666,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11694,9 +11687,9 @@
                 "lpg": 1.039
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T18:11:15+02:00",
-                "diesel": "2026-12-25T18:11:15+02:00",
-                "lpg": "2026-12-25T18:11:15+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11715,9 +11708,9 @@
                 "lpg": 1.069
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11736,9 +11729,9 @@
                 "lpg": 1.069
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11757,9 +11750,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11778,9 +11771,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11799,9 +11792,9 @@
                 "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11820,9 +11813,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T12:18:16+02:00",
-                "diesel": "2026-12-25T12:18:16+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11841,9 +11834,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T12:19:17+02:00",
-                "diesel": "2026-12-25T12:19:17+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11862,9 +11855,9 @@
                 "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T12:19:17+02:00",
-                "diesel": "2026-12-25T12:19:17+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11883,9 +11876,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T12:17:18+02:00",
-                "diesel": "2026-12-25T12:17:18+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11904,9 +11897,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T12:18:16+02:00",
-                "diesel": "2026-12-25T12:18:16+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T13:00:17+02:00",
+                "diesel": "2026-12-26T13:00:17+02:00",
+                "lpg": "2026-12-26T13:00:17+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11925,9 +11918,9 @@
                 "lpg": 1.119
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11946,9 +11939,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11967,9 +11960,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -11988,9 +11981,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12009,9 +12002,9 @@
                 "lpg": 1.119
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12030,9 +12023,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12051,9 +12044,9 @@
                 "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12072,9 +12065,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12093,9 +12086,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12114,9 +12107,9 @@
                 "lpg": 1.029
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12135,9 +12128,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12156,9 +12149,9 @@
                 "lpg": 1.049
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T12:01:17+02:00",
-                "diesel": "2026-12-25T12:01:17+02:00",
-                "lpg": "2026-12-25T12:01:17+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12177,9 +12170,9 @@
                 "lpg": 1.049
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12198,9 +12191,9 @@
                 "lpg": 1.079
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12219,9 +12212,9 @@
                 "lpg": 1.029
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12240,9 +12233,9 @@
                 "lpg": 1.029
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12261,9 +12254,9 @@
                 "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12282,9 +12275,9 @@
                 "lpg": 1.119
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12303,9 +12296,9 @@
                 "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T11:23:18+02:00",
-                "diesel": "2026-12-25T11:23:18+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12321,12 +12314,12 @@
             "prices": {
                 "pb95": 1.659,
                 "diesel": 2.049,
-                "lpg": 1.079
+                "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T14:46:19+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12342,12 +12335,12 @@
             "prices": {
                 "pb95": 1.659,
                 "diesel": 2.049,
-                "lpg": 1.079
+                "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T14:46:19+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12363,12 +12356,12 @@
             "prices": {
                 "pb95": 1.659,
                 "diesel": 2.049,
-                "lpg": 1.079
+                "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T14:47:17+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12384,12 +12377,12 @@
             "prices": {
                 "pb95": 1.659,
                 "diesel": 2.049,
-                "lpg": 1.079
+                "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T14:46:19+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12405,12 +12398,12 @@
             "prices": {
                 "pb95": 1.659,
                 "diesel": 2.049,
-                "lpg": 1.079
+                "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T14:46:19+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12429,9 +12422,9 @@
                 "lpg": 1.049
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12447,12 +12440,12 @@
             "prices": {
                 "pb95": 1.659,
                 "diesel": 2.049,
-                "lpg": 1.079
+                "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T14:46:19+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12471,9 +12464,9 @@
                 "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12491,8 +12484,8 @@
                 "diesel": 2.159
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12511,9 +12504,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12532,9 +12525,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12553,9 +12546,9 @@
                 "lpg": 1.119
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12574,9 +12567,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12595,9 +12588,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12616,9 +12609,9 @@
                 "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T11:23:18+02:00",
-                "diesel": "2026-12-25T11:23:18+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12637,9 +12630,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T18:25:13+02:00",
-                "diesel": "2026-12-25T18:25:13+02:00",
-                "lpg": "2026-12-25T18:25:13+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12658,9 +12651,9 @@
                 "lpg": 1.039
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12679,9 +12672,9 @@
                 "lpg": 1.009
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12700,9 +12693,9 @@
                 "lpg": 1.019
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12718,12 +12711,12 @@
             "prices": {
                 "pb95": 1.659,
                 "diesel": 2.049,
-                "lpg": 1.079
+                "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T14:47:17+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12742,9 +12735,9 @@
                 "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T14:23:47+02:00",
-                "diesel": "2026-12-25T14:23:47+02:00",
-                "lpg": "2026-12-25T14:23:47+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12758,14 +12751,14 @@
             "latitude": 55.497098,
             "longitude": 25.6306254,
             "prices": {
-                "pb95": 1.699,
-                "diesel": 2.099,
+                "pb95": 1.649,
+                "diesel": 2.049,
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12779,14 +12772,14 @@
             "latitude": 55.49008709,
             "longitude": 25.65090623,
             "prices": {
-                "pb95": 1.699,
-                "diesel": 2.099,
+                "pb95": 1.649,
+                "diesel": 2.049,
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12805,9 +12798,9 @@
                 "lpg": 1.119
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12826,9 +12819,9 @@
                 "lpg": 1.119
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12847,9 +12840,9 @@
                 "lpg": 1.119
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12868,9 +12861,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12889,9 +12882,9 @@
                 "lpg": 1.009
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12910,9 +12903,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12931,9 +12924,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12952,9 +12945,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12972,8 +12965,8 @@
                 "diesel": 2.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12992,9 +12985,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13013,9 +13006,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13034,9 +13027,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13055,9 +13048,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13076,9 +13069,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13097,9 +13090,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13118,9 +13111,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13139,9 +13132,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13160,9 +13153,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13181,9 +13174,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13202,9 +13195,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13222,8 +13215,8 @@
                 "diesel": 2.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13241,8 +13234,8 @@
                 "diesel": 2.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13261,9 +13254,9 @@
                 "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13282,9 +13275,9 @@
                 "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13303,9 +13296,9 @@
                 "lpg": 1.119
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13324,9 +13317,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13340,14 +13333,14 @@
             "latitude": 55.92639672,
             "longitude": 23.30730547,
             "prices": {
-                "pb95": 1.699,
-                "diesel": 2.099,
+                "pb95": 1.679,
+                "diesel": 2.079,
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T18:57:14+02:00",
-                "diesel": "2026-12-25T18:57:14+02:00",
-                "lpg": "2026-12-25T18:57:14+02:00"
+                "pb95": "2026-12-26T15:15:16+02:00",
+                "diesel": "2026-12-26T15:15:16+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13361,14 +13354,14 @@
             "latitude": 55.90540765,
             "longitude": 23.26014027,
             "prices": {
-                "pb95": 1.699,
-                "diesel": 2.099,
+                "pb95": 1.679,
+                "diesel": 2.079,
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T15:14:19+02:00",
+                "diesel": "2026-12-26T15:14:19+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13387,9 +13380,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13403,14 +13396,14 @@
             "latitude": 55.94410481,
             "longitude": 23.33116287,
             "prices": {
-                "pb95": 1.699,
-                "diesel": 2.099,
+                "pb95": 1.679,
+                "diesel": 2.079,
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T15:14:19+02:00",
+                "diesel": "2026-12-26T15:14:19+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13429,9 +13422,9 @@
                 "lpg": 1.099
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13449,8 +13442,8 @@
                 "diesel": 2.119
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13469,9 +13462,9 @@
                 "lpg": 1.069
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13490,9 +13483,9 @@
                 "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T11:23:18+02:00",
-                "diesel": "2026-12-25T11:23:18+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13511,9 +13504,9 @@
                 "lpg": 1.119
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13532,9 +13525,9 @@
                 "lpg": 1.119
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13553,9 +13546,9 @@
                 "lpg": 1.119
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13574,9 +13567,9 @@
                 "lpg": 1.064
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13595,9 +13588,9 @@
                 "lpg": 0.989
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13616,9 +13609,9 @@
                 "lpg": 1.04
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13637,9 +13630,9 @@
                 "lpg": 1.12
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         },
@@ -13708,9 +13701,9 @@
                 "lpg": 1.14
             },
             "price_updated_at": {
-                "pb95": "2026-12-25T10:00:00+02:00",
-                "diesel": "2026-12-25T10:00:00+02:00",
-                "lpg": "2026-12-25T10:00:00+02:00"
+                "pb95": "2026-12-26T10:00:00+02:00",
+                "diesel": "2026-12-26T10:00:00+02:00",
+                "lpg": "2026-12-26T10:00:00+02:00"
             },
             "unavailable_fuels": []
         }
