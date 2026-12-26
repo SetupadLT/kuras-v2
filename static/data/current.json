@@ -5,10 +5,10 @@
         "name": "Lietuvos energetikos agentūra (LEA)",
         "page_url": "https://degalukainos.ena.lt/",
         "source_date": "2026-12-26",
-        "generated_at": "2026-12-26T18:51:23+00:00",
-        "checksum_sha256": "18ae304aef2d52add2e13055fdb765d1eecf7294f65a05053a835c1a5c5b6587",
+        "generated_at": "2026-12-26T22:46:33+00:00",
+        "checksum_sha256": "9cac888dda7639df6db839bebe7c71eba3b2fc59fa33b2ea705e66d7bf957d9a",
         "parser_version": "lea-live-api-v2",
-        "source_updated_at": "2026-12-26T19:21:13+02:00"
+        "source_updated_at": "2026-12-26T23:23:14+02:00"
     },
     "summary": {
         "station_count": 759,
@@ -10914,9 +10914,9 @@
                 "lpg": 1.059
             },
             "price_updated_at": {
-                "pb95": "2026-12-26T15:53:20+02:00",
-                "diesel": "2026-12-26T15:53:20+02:00",
-                "lpg": "2026-12-26T15:53:20+02:00"
+                "pb95": "2026-12-26T21:22:18+02:00",
+                "diesel": "2026-12-26T21:22:18+02:00",
+                "lpg": "2026-12-26T21:22:18+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12693,9 +12693,9 @@
                 "lpg": 1.019
             },
             "price_updated_at": {
-                "pb95": "2026-12-26T10:00:00+02:00",
-                "diesel": "2026-12-26T10:00:00+02:00",
-                "lpg": "2026-12-26T10:00:00+02:00"
+                "pb95": "2026-12-26T23:23:14+02:00",
+                "diesel": "2026-12-26T23:23:14+02:00",
+                "lpg": "2026-12-26T23:23:14+02:00"
             },
             "unavailable_fuels": []
         },
