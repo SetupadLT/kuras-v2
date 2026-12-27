@@ -5,10 +5,10 @@
         "name": "Lietuvos energetikos agentūra (LEA)",
         "page_url": "https://degalukainos.ena.lt/",
         "source_date": "2026-12-27",
-        "generated_at": "2026-12-27T16:08:40+00:00",
-        "checksum_sha256": "d3f954e2d10626d1c776b8779ae930fe0efa301468c9e5b99fe3f933ae8600bd",
+        "generated_at": "2026-12-27T20:39:25+00:00",
+        "checksum_sha256": "a512d04c3a528c6d853158b8255f64f10510ed3e0e93d5ef4eb92415db6d30bb",
         "parser_version": "lea-live-api-v2",
-        "source_updated_at": "2026-12-27T17:57:18+02:00"
+        "source_updated_at": "2026-12-27T22:00:13+02:00"
     },
     "summary": {
         "station_count": 759,
@@ -7189,11 +7189,11 @@
             "longitude": 21.23857198,
             "prices": {
                 "pb95": 1.639,
-                "diesel": 2.019
+                "diesel": 2.049
             },
             "price_updated_at": {
                 "pb95": "2026-12-27T10:00:00+02:00",
-                "diesel": "2026-12-27T10:00:00+02:00"
+                "diesel": "2026-12-27T19:09:19+02:00"
             },
             "unavailable_fuels": []
         },
@@ -10701,9 +10701,9 @@
                 "lpg": 1.049
             },
             "price_updated_at": {
-                "pb95": "2026-12-27T10:00:00+02:00",
-                "diesel": "2026-12-27T10:00:00+02:00",
-                "lpg": "2026-12-27T10:00:00+02:00"
+                "pb95": "2026-12-27T22:00:13+02:00",
+                "diesel": "2026-12-27T22:00:13+02:00",
+                "lpg": "2026-12-27T22:00:13+02:00"
             },
             "unavailable_fuels": []
         },
@@ -12083,9 +12083,9 @@
                 "lpg": 1.079
             },
             "price_updated_at": {
-                "pb95": "2026-12-27T10:00:00+02:00",
-                "diesel": "2026-12-27T10:00:00+02:00",
-                "lpg": "2026-12-27T10:00:00+02:00"
+                "pb95": "2026-12-27T19:45:15+02:00",
+                "diesel": "2026-12-27T19:45:15+02:00",
+                "lpg": "2026-12-27T19:45:15+02:00"
             },
             "unavailable_fuels": []
         },
