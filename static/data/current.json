@@ -5,8 +5,8 @@
         "name": "Lietuvos energetikos agentūra (LEA)",
         "page_url": "https://degalukainos.ena.lt/",
         "source_date": "2026-12-28",
-        "generated_at": "2026-12-29T01:16:43+00:00",
-        "checksum_sha256": "4711d54bd6b005f3298ae9e3ecb8d3dc0fedaf22817a757e2324cdacc041dd37",
+        "generated_at": "2026-12-29T08:23:52+00:00",
+        "checksum_sha256": "27d4743d5c60386bd1d3094a364c8b56e395241bf2a81ed5018de9a5494e13ba",
         "parser_version": "lea-live-api-v2",
         "source_updated_at": "2026-12-28T22:59:51+02:00"
     },
@@ -10659,10 +10659,10 @@
             "unavailable_fuels": []
         },
         {
-            "id": "21fcf23a123ac03f",
+            "id": "36543221c3e8d9cd",
             "name": "RV",
             "brand": "RV",
-            "address": "Mažeikiai, Algirdo g. 42, 89101",
+            "address": "Mažeikiai, Algirdo g. 42, 89103",
             "city": "Mažeikiai",
             "municipality": "Mažeikių r. sav.",
             "latitude": 56.31857887,

@@ -4770,6 +4770,12 @@
             "address": "Veiverių g. 132, Kaunas",
             "city": "Veiverių g. 132",
             "municipality": "Kauno m. sav."
+        },
+        "36543221c3e8d9cd": {
+            "brand": "RV",
+            "address": "Mažeikiai, Algirdo g. 42, 89103",
+            "city": "Mažeikiai",
+            "municipality": "Mažeikių r. sav."
         }
     },
     "days": [
@@ -239516,7 +239522,7 @@
                     "diesel": 2.1,
                     "lpg": 1.05
                 },
-                "21fcf23a123ac03f": {
+                "36543221c3e8d9cd": {
                     "lpg": 0.96
                 },
                 "1572226c86eeda67": {
